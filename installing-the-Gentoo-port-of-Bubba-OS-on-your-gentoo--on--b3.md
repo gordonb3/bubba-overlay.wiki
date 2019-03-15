@@ -1,1 +1,1 @@
-***installing the Gentoo port of Bubba OS on your gentoo-on-b3­ &#196;
+***installing the Gentoo port of Bubba OS on your gentoo-on-b3­ &hyphen;
