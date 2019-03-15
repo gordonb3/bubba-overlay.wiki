@@ -7,6 +7,8 @@ Please feel free to modify existing content, or to add new pages of your own!
 * [[Adding the bubba overlay to your gentoo‐on‐b3]] or gentoo‐on‐b2
     * [[Installing the Gentoo port of Bubba OS on your gentoo‐on‐b3 or gentoo‐on‐b2]]
 
+* [[Using a binhost]]
+
 * [Sakaki's manual for seting up your Gentoo PC for Cross-Compilation with crossdev](https://github.com/sakaki-/gentoo-on-b3/wiki/Set-Up-Your-Gentoo-PC-for-Cross-Compilation-with-crossdev)
     * [Build a B3 Kernel on your crossdev PC](https://github.com/sakaki-/gentoo-on-b3/wiki/Build-a-B3-Kernel-on-your-crossdev-PC)
     * [Set Up your crossdev PC for Distributed Compilation with distcc](https://github.com/sakaki-/gentoo-on-b3/wiki/Set-Up-Your-crossdev-PC-for-Distributed-Compilation-with-distcc)
