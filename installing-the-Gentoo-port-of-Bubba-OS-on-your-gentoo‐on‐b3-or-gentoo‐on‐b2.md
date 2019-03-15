@@ -30,3 +30,6 @@ b3 ~ # emerge --ask --verbose virtual/bubba
 ```
 Inspect the package list for USE flags you may want to change and continue when satisfied.
 
+## Tips and Tricks
+
+Compiling on the Excito box itself can take a serious amount of time. Do check out the options for using a binhost or crossdev machine.
