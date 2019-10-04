@@ -9,10 +9,10 @@ Please feel free to modify existing content, or to add new pages of your own!
 
 * [[Using a binhost]]
 
-* [Sakaki's manual for seting up your Gentoo PC for Cross-Compilation with crossdev](https://github.com/sakaki-/gentoo-on-b3/wiki/Set-Up-Your-Gentoo-PC-for-Cross-Compilation-with-crossdev)
-    * [Build a B3 Kernel on your crossdev PC](https://github.com/sakaki-/gentoo-on-b3/wiki/Build-a-B3-Kernel-on-your-crossdev-PC)
-    * [Set Up your crossdev PC for Distributed Compilation with distcc](https://github.com/sakaki-/gentoo-on-b3/wiki/Set-Up-Your-crossdev-PC-for-Distributed-Compilation-with-distcc)
-        * [Set Up your B3 as a distcc Client](https://github.com/sakaki-/gentoo-on-b3/wiki/Set-Up-Your-B3-as-a-distcc-Client)
+* [Sakaki's manual for seting up your Gentoo PC for Cross-Compilation with crossdev](/sakaki-/gentoo-on-b3/wiki/Set-Up-Your-Gentoo-PC-for-Cross-Compilation-with-crossdev)
+    * [Build a B3 Kernel on your crossdev PC](/sakaki-/gentoo-on-b3/wiki/Build-a-B3-Kernel-on-your-crossdev-PC)
+    * [Set Up your crossdev PC for Distributed Compilation with distcc](/sakaki-/gentoo-on-b3/wiki/Set-Up-Your-crossdev-PC-for-Distributed-Compilation-with-distcc)
+        * [Set Up your B3 as a distcc Client](/sakaki-/gentoo-on-b3/wiki/Set-Up-Your-B3-as-a-distcc-Client)
 
 * [USE flag reference](USE-flags)
 
