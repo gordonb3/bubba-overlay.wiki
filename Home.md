@@ -14,7 +14,7 @@ Please feel free to modify existing content, or to add new pages of your own!
     * [Set Up your crossdev PC for Distributed Compilation with distcc](https://github.com/sakaki-/gentoo-on-b3/wiki/Set-Up-Your-crossdev-PC-for-Distributed-Compilation-with-distcc)
         * [Set Up your B3 as a distcc Client](https://github.com/sakaki-/gentoo-on-b3/wiki/Set-Up-Your-B3-as-a-distcc-Client)
 
-
+* [USE flag reference](../USE-flags)
 
 ## Common Issues
 * [[How to get rid of "File descriptor ... leaked on lvm invocation" message]]
