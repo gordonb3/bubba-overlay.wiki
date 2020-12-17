@@ -19,7 +19,7 @@ Please feel free to modify existing content, or to add new pages of your own!
 ## Common Issues
 * [[How to get rid of "File descriptor ... leaked on lvm invocation" message]]
 * [[What does "Relocations in generic ELF (EM: 3)" mean?]]
-
+* [[Squeezebox-Radio-fails-to-connect-to-LMS-8:-%22Update-required%22]]
 
 ## The Small Print
 
