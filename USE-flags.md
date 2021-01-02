@@ -5,6 +5,6 @@ Gentoo allows users to select specific features and optional modules when they i
 * [[app‐admin ̸ bubba‐frontend]]   [+apache2 nginx systemd debug]
 * [[app‐admin ̸ bubba‐networkmanager]]   [+wifi systemd]
 * [[net‐misc ̸ forked‐easyfind‐client]]   [+dhcp +remote-router systemd]
-* [[net‐p2p ̸ filetransferdaemon]]   [+apache2 +upload +libtorrent systemd]
+* [[net‐p2p ̸ filetransferdaemon]]   [+apache2 +upload libtorrent systemd]
 * [[sys‐apps ̸ bubba‐info]]   [apache2 +php +perl python]
 * [[sys‐apps ̸ sysvinit]]   [selinux ibm static kernel_FreeBSD +feroceon]
