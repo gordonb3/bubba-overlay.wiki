@@ -7,4 +7,3 @@ Gentoo allows users to select specific features and optional modules when they i
 * [[net‐misc ̸ forked‐easyfind‐client]]   [+dhcp +remote-router systemd]
 * [[net‐p2p ̸ filetransferdaemon]]   [+apache2 +upload libtorrent systemd]
 * [[sys‐apps ̸ bubba‐info]]   [apache2 +php +perl python]
-* [[sys‐apps ̸ sysvinit]]   [selinux ibm static kernel_FreeBSD +feroceon]
